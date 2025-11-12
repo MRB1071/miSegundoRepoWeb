@@ -1,20 +1,50 @@
-Ulibro Manizales - Repositorio de Ejemplo:
-Este es el repositorio inicial para el proyecto Ulibro Manizales, creado como material de apoyo para el curso de DevOps de la Universidad de Manizales.
+# 🚗 Carros Premium
 
-Propósito del Proyecto:
-Ulibro Manizales tiene como objetivo ser una plataforma web donde los estudiantes de la Universidad de Manizales puedan intercambiar sus libros de texto usados de manera fácil y segura.
+Una página web moderna y elegante dedicada a mostrar autos de lujo, deportivos y eléctricos.  
+Desarrollada con **HTML5** y **CSS3**, sin necesidad de frameworks ni librerías externas.
 
-La versión actual en este repositorio corresponde a un Producto Mínimo Viable (MVP) estático, diseñado principalmente para practicar los flujos de trabajo de Git y DevOps, y para validar el interés inicial en la idea.
+---
 
-Cómo Empezar:
-Por ahora, este proyecto es una simple página web estática. No requiere pasos de instalación complejos.
+## 📂 Estructura del proyecto
 
-1. Clona este repositorio en tu máquina local usando el siguiente comando:
+carros-premium/  
+│  
+├── index.html → Página principal con la estructura del sitio  
+├── styles.css → Estilos visuales del sitio  
+└── README.md → Información del proyecto  
 
-	git clone <URL_DEL_REPOSITORIO>
+---
 
-2. Navega a la carpeta del proyecto.
+## 🧱 Descripción
 
-3. Abre el archivo index.html en tu navegador web preferido.
+**Carros Premium** es un sitio web informativo que muestra:
+- Una sección de inicio con un encabezado atractivo y un llamado a la acción.  
+- Modelos destacados con imágenes de autos de lujo y eléctricos.  
+- Una lista de servicios relacionados con venta, mantenimiento y financiamiento.  
+- Un formulario de contacto funcional (sin backend).  
 
-¡Y eso es todo! Ya puedes ver la página de inicio del proyecto.
+El diseño es limpio, responsivo y fácil de adaptar a diferentes marcas o concesionarios.
+
+---
+
+## 🚀 Cómo usar
+
+1. Descarga todos los archivos y colócalos dentro de una misma carpeta (por ejemplo, `carros-premium`).
+2. Abre el archivo **`index.html`** en tu navegador web preferido.
+3. ¡Explora los modelos y disfruta del diseño!
+
+---
+
+## 🎨 Personalización
+
+Puedes modificar fácilmente el contenido y la apariencia del sitio:
+
+- **Colores principales:**  
+  Edita el color base en `styles.css` (por defecto es `#ff3c00`).
+  
+- **Imágenes:**  
+  Reemplaza las URLs en la sección **Modelos** (`index.html`) con tus propias imágenes.
+
+- **Textos:**  
+  Cambia los títulos, descripciones o enlaces del menú según tus necesidades.
+
