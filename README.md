@@ -1,20 +1,45 @@
-Ulibro Manizales - Repositorio de Ejemplo:
-Este es el repositorio inicial para el proyecto Ulibro Manizales, creado como material de apoyo para el curso de DevOps de la Universidad de Manizales.
+# 🚗 Carros Premium
 
-Propósito del Proyecto:
-Ulibro Manizales tiene como objetivo ser una plataforma web donde los estudiantes de la Universidad de Manizales puedan intercambiar sus libros de texto usados de manera fácil y segura.
+Una página web moderna, **elegante y dinámica**, creada con **HTML5 + CSS3** sin usar JavaScript.  
+Ideal para mostrar autos de lujo, deportivos o eléctricos.
 
-La versión actual en este repositorio corresponde a un Producto Mínimo Viable (MVP) estático, diseñado principalmente para practicar los flujos de trabajo de Git y DevOps, y para validar el interés inicial en la idea.
+---
 
-Cómo Empezar:
-Por ahora, este proyecto es una simple página web estática. No requiere pasos de instalación complejos.
+## 📂 Estructura del proyecto
 
-1. Clona este repositorio en tu máquina local usando el siguiente comando:
 
-	git clone <URL_DEL_REPOSITORIO>
+---
 
-2. Navega a la carpeta del proyecto.
+## 🧱 Descripción
 
-3. Abre el archivo index.html en tu navegador web preferido.
+**Carros Premium** ofrece:
+- Un **encabezado fijo** con navegación suave.  
+- Una **sección de héroe** con imagen de fondo y llamada a la acción.  
+- **Modelos destacados** con animaciones CSS.  
+- **Servicios** con efectos hover.  
+- **Formulario de contacto** funcional (solo frontend).  
+- **Botón visual** para cambiar el tema (modo claro/oscuro) sin JavaScript.
 
-¡Y eso es todo! Ya puedes ver la página de inicio del proyecto.
+---
+
+## 🚀 Cómo usar
+
+1. Descarga todos los archivos y colócalos en una carpeta llamada `carros-premium`.  
+2. Abre `index.html` en tu navegador.  
+3. Explora el contenido y cambia el modo visual con el botón 🌙.  
+
+---
+
+## 🎨 Personalización
+
+Puedes editar fácilmente el sitio desde `styles.css`:
+
+- **Colores principales:** cambia las variables en `:root`.  
+- **Imágenes:** reemplaza las URLs en la sección de modelos.  
+- **Textos:** modifica los títulos o descripciones directamente en `index.html`.
+
+---
+
+## 💎 Créditos
+
+Desarrollado como un proyecto educativo moderno y responsivo, utilizando solo **HTML y CSS**.  
