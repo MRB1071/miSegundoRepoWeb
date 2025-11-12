@@ -3,20 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ulibro Manizales</title>
-       <link rel="stylesheet" href="style.css">
+    <title>Carros Premium</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Carros<span>Premium</span></h1>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#modelos">Modelos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <main class="container">
-        <h1>Ulibro Manizales</h1>
-        <p>¡Próximamente! La plataforma para intercambiar tus libros de texto usados de la Universidad de Manizales. Ahorra dinero, encuentra los libros que necesitas y dales una segunda vida a los que ya no usas.</p>
-        
-        <div class="cta-box">
-            <h2>¿Te interesa?</h2>
-            <p>Déjanos tu correo y sé el primero en saber cuándo lancemos.</p>
-            <button>¡Quiero saber más!</button>
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Descubre los mejores autos del mundo</h2>
+            <p>Deportivos, eléctricos y de lujo. ¡Encuentra tu próximo carro hoy!</p>
+            <a href="#modelos" class="btn">Ver Modelos</a>
         </div>
-    </main>
+    </section>
+
+    <section id="modelos" class="models">
+        <h2>Modelos Destacados</h2>
+        <div class="model-grid">
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2016/11/21/12/59/car-1846910_1280.jpg" alt="Auto deportivo rojo">
+                <h3>Ferrari F8</h3>
+                <p>Motor V8 biturbo de 710 HP. Velocidad y elegancia en su máxima expresión.</p>
+            </div>
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2017/01/06/19/15/tesla-1954423_1280.jpg" alt="Tesla Model S">
+                <h3>Tesla Model S</h3>
+                <p>Eléctrico, rápido y moderno. Hasta 652 km de autonomía.</p>
+            </div>
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2018/03/26/20/55/bmw-3261722_1280.jpg" alt="BMW M4">
+                <h3>BMW M4</h3>
+                <p>Un coupé potente con un diseño deportivo y tecnología de punta.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="services">
+        <h2>Servicios</h2>
+        <ul>
+            <li>🚗 Venta de autos nuevos y usados</li>
+            <li>🔧 Mantenimiento y reparación</li>
+            <li>💰 Financiamiento personalizado</li>
+            <li>🧼 Detallado y estética automotriz</li>
+        </ul>
+    </section>
+
+    <section id="contacto" class="contact">
+        <h2>Contáctanos</h2>
+        <form>
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="email" placeholder="Tu correo" required>
+            <textarea placeholder="Mensaje..." required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 CarrosPremium. Todos los derechos reservados.</p>
+    </footer>
 </body>
 </html>

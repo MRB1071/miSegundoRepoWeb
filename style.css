@@ -1,54 +1,171 @@
-body {
-    font-family: sans-serif;
-    background-color: #f4f4f9;
-    color: #333;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
+/* ===== Estilos generales ===== */
+* {
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
 }
 
-.container {
+body {
+    color: #333;
+    background-color: #fafafa;
+}
+
+/* ===== Header y navegación ===== */
+header {
+    background: #111;
+    color: #fff;
+    padding: 15px 0;
+}
+
+.navbar {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+}
+.logo span {
+    color: #ff3c00;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    transition: 0.3s;
+}
+.nav-links a:hover {
+    color: #ff3c00;
+}
+
+/* ===== Hero ===== */
+.hero {
+    background: url("https://cdn.pixabay.com/photo/2016/12/13/22/43/car-1905283_1280.jpg") no-repeat center center/cover;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    background-color: #ffffff;
-    padding: 40px;
+    color: #fff;
+}
+.hero-content {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 30px;
     border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-    max-width: 600px;
-    margin: 20px;
+}
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 25px;
+    background: #ff3c00;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #e63200;
 }
 
-h1 {
-    color: #2c3e50;
-    font-size: 2.5em;
+/* ===== Modelos ===== */
+.models {
+    padding: 50px 10%;
+    text-align: center;
+}
+.models h2 {
+    margin-bottom: 30px;
+}
+.model-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.card h3 {
+    margin: 15px 0 10px;
+    color: #ff3c00;
+}
+.card p {
+    padding: 0 15px 20px;
+    color: #555;
 }
 
-p {
-    line-height: 1.6;
+/* ===== Servicios ===== */
+.services {
+    background: #111;
+    color: #fff;
+    padding: 50px 10%;
+    text-align: center;
+}
+.services ul {
+    list-style: none;
+    margin-top: 20px;
+}
+.services li {
+    margin: 10px 0;
     font-size: 1.1em;
 }
 
-.cta-box {
-    margin-top: 30px;
-    padding: 20px;
-    background-color: #e8f4fd;
-    border-left: 5px solid #3498db;
+/* ===== Contacto ===== */
+.contact {
+    padding: 50px 10%;
+    text-align: center;
+}
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: auto;
+}
+.contact input,
+.contact textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
     border-radius: 5px;
 }
-
-button {
-    background-color: #3498db;
-    color: white;
+.contact button {
+    background: #ff3c00;
+    color: #fff;
+    padding: 10px;
     border: none;
-    padding: 15px 30px;
-    font-size: 1em;
     border-radius: 5px;
     cursor: pointer;
-    margin-top: 15px;
-    transition: background-color 0.3s ease;
+    transition: 0.3s;
+}
+.contact button:hover {
+    background: #e63200;
 }
 
-button:hover {
-    background-color: #2980b9;
+/* ===== Footer ===== */
+footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9em;
 }
